@@ -1,0 +1,1 @@
+attempting to utilize AlphaZero like protocols to train neural nets on board games like GO
